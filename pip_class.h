@@ -1,4 +1,6 @@
+#pragma once
 #include <iostream>
+#include "pip_class.h"
 
 class Pip
 {
