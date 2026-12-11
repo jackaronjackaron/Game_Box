@@ -1,13 +1,23 @@
 #include <iostream>
 #include "pip_class.h"
+#include "greeting.h"
 
 int main()
 {
-    //first comment
-    std::cout << "Hello Repository" << std::endl;
-    std::cout << "Goodbye Repository" << std::endl;
+    // first comment
+
+    // initialise data members
     Pip pip;
+
+    // call greeting
+    greeting();
+
+    // set and get x value
     pip.setX(10);
     std::cout << pip.getX() << std::endl;
+
+    // call farewell
+    farewell();
+    
     return 0;
 }
