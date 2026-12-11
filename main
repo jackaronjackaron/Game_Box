@@ -1,6 +1,9 @@
 #include <iostream>
 
-int main() {
+int main()
+{
+    //first comment
     std::cout << "Hello Repository" << std::endl;
+    std::cout << "Goodbye Repository" << std::endl;
     return 0;
 }
