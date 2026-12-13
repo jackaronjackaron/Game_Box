@@ -2,9 +2,6 @@
 #include "functions.h"
 #include <windows.h>
 
-//DEFINITIONS
-HANDLE console = GetStdHandle(STD_OUTPUT_HANDLE);
-COORD CursorPosition;
 
 void greeting()
 {
@@ -16,10 +13,16 @@ void farewell()
     std::cout << "Goodbye Repository" << std::endl;
 }
 
-void gotoXY(int x, int y)
+void gotoXY(int x, int y, std::string txt)
 {
+    HANDLE console = GetStdHandle(STD_OUTPUT_HANDLE);
+    COORD CursorPosition;
+
     CursorPosition.X = x; 
 	CursorPosition.Y = y; 
-	SetConsoleCursorPosition(console,CursorPosition); 
+
+	SetConsoleCursorPosition(console,CursorPosition);
+    
+    std::cout << txt;
 }
     

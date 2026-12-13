@@ -2,6 +2,7 @@
 #include <iostream>
 #include "pip_class.h"
 
+
 class Pip
 {
     private:
@@ -9,6 +10,8 @@ class Pip
     int y;
     int gx;
     int gy;
+    std::string symbol;
+    int dly;
 
 
     public:
@@ -17,9 +20,19 @@ class Pip
     int getY();
     int getGX();
     int getGY();
+    std::string getSymbol();
+    int getDly();
+
     void setX(int nx);
     void setY(int ny);
     void setGX(int ngx);
     void setGY(int ngy);
+    void setSymbol(std::string nsymbol);
+    void setDly(int ndly);
+
+    void printPip();
+    void movePip();
+
+
 
 };
