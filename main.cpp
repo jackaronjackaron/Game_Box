@@ -1,6 +1,6 @@
 #include <iostream>
 #include "pip_class.h"
-#include "greeting.h"
+#include "functions.h"
 
 int main()
 {

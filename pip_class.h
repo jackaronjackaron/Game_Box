@@ -6,14 +6,20 @@ class Pip
 {
     private:
     int x;
-    // int y;
-    // int gx;
-    // int gy;
+    int y;
+    int gx;
+    int gy;
 
 
     public:
     Pip();
     int getX();
-    void setX(int x);
+    int getY();
+    int getGX();
+    int getGY();
+    void setX(int nx);
+    void setY(int ny);
+    void setGX(int ngx);
+    void setGY(int ngy);
 
 };
